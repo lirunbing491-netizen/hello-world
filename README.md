@@ -8,6 +8,6 @@ A minimal Python greeter.
 python hello.py
 ```
 
-## Instalation
+## Installation
 
 No dependencies required — just Python 3.
